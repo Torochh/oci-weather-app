@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+pogoda/
+*.egg-info/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Flutter / Dart / Android
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+mobile/build/
+mobile/.idea/
+*.iml
+*.apk
+*.aab
+*.jks
+*.keystore
+key.properties
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
